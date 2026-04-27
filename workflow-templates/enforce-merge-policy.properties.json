@@ -1,0 +1,5 @@
+{
+  "name": "Enforce Merge Policy",
+  "description": "Ensures PRs to main branch only come from staging. Enforces feature -> staging -> main flow.",
+  "iconName": "shield"
+}
